@@ -8,6 +8,10 @@ The roadmap is subject to change at any time.
 
 * Register patient offline
 
+* Sync offline patient registration with server using background sync. See issue [Error creating patient with background sync](https://github.com/ivange94/openmrs-owa-offlineapp/issues/1)
+
+* Sync dashboard. See issue [Sync dashboard](https://github.com/ivange94/openmrs-owa-offlineapp/issues/2)
+
 # Version 1.1.0 (Mid Jan, 2018)
 
 * Offline support for all forms
