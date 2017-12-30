@@ -4,10 +4,10 @@ To propose additions or changes to the roadmap, please file a [new issue](https:
 
 The roadmap is subject to change at any time.
 
-# Version 1.0.0 (Jan 5, 2017)
+# Version 1.0.0 (Jan 5, 2018)
 
 * Register patient offline
 
-# Version 1.1.0 (Mid Jan, 2017)
+# Version 1.1.0 (Mid Jan, 2018)
 
 * Offline support for all forms
